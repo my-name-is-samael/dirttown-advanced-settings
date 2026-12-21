@@ -1,0 +1,82 @@
+# Advanced Settings: an ADVANCED section at the end of the game's own Settings window, after Half-rate physics.
+# Made for Dirt Town 0.2.0, game id 8bc760ee0dcf.
+name = "Advanced Settings"
+version = "1.0.0"
+author = "TontonSamael"
+description = "Adds an ADVANCED section to the game's Settings window: shadows, grass, trees, render distance, fog, ground details, outlines, machine detail, clear weather, low end mode, quick terrain and rocks formation. Needs Mod Settings."
+loader = "4.1.1"
+enabled = true
+game = ["8bc760ee0dcf"]
+needs = ["advanced_settings.dll"]
+events = ["frame", "tick"]
+
+[[setting]]
+name = "shadow level"
+default = "100"
+help = "Shadows: 0 = off, 50 = ambient occlusion only, 100 = on (the game's own)."
+
+[[setting]]
+name = "shadow distance"
+default = "50"
+help = "Shadow distance: 0 to 100 on the slider, 50 = the game's own (never below 10 %)."
+
+[[setting]]
+name = "grass density"
+default = "50"
+help = "Grass density: 0, 25, 50, 75 or 100 = level 0 to 4; 50 (level 2) is the game's own."
+
+[[setting]]
+name = "grass distance"
+default = "50"
+help = "Vegetation distance: 0 to 100 on the slider, 50 = the game's own (0 grows no grass)."
+
+[[setting]]
+name = "tree detail distance"
+default = "50"
+help = "Tree detail distance: 0 to 100 on the slider, 50 = the game's own."
+
+[[setting]]
+name = "fog"
+default = "1"
+help = "Fog: 1 = the game's own, 0 = clear air."
+
+[[setting]]
+name = "ground details"
+default = "1"
+help = "Ground details: 1 = the small shards on moved ground are drawn (the game's own), 0 = not drawn."
+
+[[setting]]
+name = "render distance"
+default = "100"
+help = "Render distance: 0 to 99 on the slider = 50 to 1000 m, 100 = unlimited."
+
+[[setting]]
+name = "quick terrain formation"
+default = "0"
+help = "1 = moved dirt and gravel rest and merge into the ground 16 times sooner."
+
+[[setting]]
+name = "quick rocks formation"
+default = "0"
+help = "1 = rocks and pieces of rock are put to rest 4 times sooner."
+
+[[setting]]
+name = "machine detail distance"
+default = "50"
+help = "Machine detail distance: 0 to 100 on the slider, 50 = the game's own (never below 10 %)."
+
+[[setting]]
+name = "clear weather"
+default = "0"
+help = "1 = the weather is held clear (no rain, no snow). A game on your own only."
+
+[[setting]]
+name = "low end mode"
+default = "0"
+help = "1 = frames no longer wait for the display's refresh (mailbox or immediate present mode), held to 60 a second."
+
+[[setting]]
+name = "outlines"
+default = "1"
+help = "1 = the game's outlines, 0 = off (the white selection outline stays)."
+
