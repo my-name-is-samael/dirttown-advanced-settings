@@ -1,7 +1,7 @@
 # Advanced Settings: an ADVANCED section at the end of the game's own Settings window, after Half-rate physics.
 # Made for Dirt Town 0.2.0, game id 8bc760ee0dcf.
 name = "Advanced Settings"
-version = "1.0.0"
+version = "1.0.1"
 author = "TontonSamael"
 description = "Adds an ADVANCED section to the game's Settings window: shadows, grass, trees, render distance, fog, ground details, outlines, machine detail, clear weather, low end mode, quick terrain and rocks formation. Needs Mod Settings."
 loader = "4.1.1"

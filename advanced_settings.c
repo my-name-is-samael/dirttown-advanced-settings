@@ -1,4 +1,4 @@
-// Advanced Settings 1.0.0: an ADVANCED section at the end of the game's own Settings window, after the "Half-rate physics" row (the GRAPHICS
+// Advanced Settings 1.0.1: an ADVANCED section at the end of the game's own Settings window, after the "Half-rate physics" row (the GRAPHICS
 // section), drawn in the game's own style: label, dotted leader line, widget. Requires the Mod Settings library (mods\mod_settings).
 // Built for Dirt Town 0.2.0, game id 8bc760ee0dcf, Dirt Town Mod Loader 4.1.1 or newer.
 //
@@ -491,7 +491,7 @@ BOOL WINAPI DllMain(HINSTANCE h, DWORD why, LPVOID r) {
         return TRUE;
     }
     base = ml->game;
-    ml->Log(MOD, "1.0.0 on game %s, loader %s (API %d)", ml->game_id, ml->loader_version, ml->version);
+    ml->Log(MOD, "1.0.1 on game %s, loader %s (API %d)", ml->game_id, ml->loader_version, ml->version);
     for (int i = 0; i < NOPTS; i++) Load(&g_opts[i]);
     ml->Subscribe(MOD, ML_FRAME, (void*)&OnFrame);
     ml->Subscribe(MOD, ML_TICK, (void*)&OnTick);
